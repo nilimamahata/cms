@@ -63,8 +63,8 @@ const ExploreServices = () => {
         <div className="tabs-container">
           <div className="main-tabs">
             <button className={`tab ${selectedMainTab === 'Online' ? 'selected' : ''}`} onClick={() => handleMainTabClick('Online')}>Online</button>
-            <button className={`tab ${selectedMainTab === 'Classroom' ? 'selected' : ''}`} onClick={() => handleMainTabClick('Classroom')} disabled title="Upcoming feature">Classroom Training <span className="lock-icon">🔒</span></button>
-            <button className={`tab ${selectedMainTab === 'Software Development' ? 'selected' : ''}`} onClick={() => handleMainTabClick('Software Development')} disabled title="Upcoming feature">Software Development <span className="lock-icon">🔒</span></button>
+            <button className={`tab ${selectedMainTab === 'Classroom' ? 'selected' : ''}`} onClick={() => handleMainTabClick('Classroom')} disabled title="Upcoming feature">Classroom Training</button>
+            <button className={`tab ${selectedMainTab === 'Software Development' ? 'selected' : ''}`} onClick={() => handleMainTabClick('Software Development')} disabled title="Upcoming feature">Software Development</button>
           </div>
 
           <div className="sub-tabs">

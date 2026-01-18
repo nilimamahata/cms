@@ -6,12 +6,13 @@
  */
 
 import React, { useState } from 'react'; // Import React and useState hook for state management
-import { Link } from 'react-router-dom'; // Import Link for navigation
+import { Link, useNavigate } from 'react-router-dom'; // Import Link and useNavigate for navigation
 import { useLanguage } from '../contexts/LanguageContext'; // Import language context
 import './Login.css'; // Import the CSS file for styling
 
 const Login = () => {
   const { t } = useLanguage(); // Get translation function
+  const navigate = useNavigate(); // Hook for navigation
   // State variables to store email and password input values
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -23,7 +24,11 @@ const Login = () => {
   const handleSubmit = (e) => {
     e.preventDefault(); // Prevent default form submission behavior
     // TODO: Implement actual login logic (e.g., API call to authenticate user)
-    console.log('Login:', { email, password }); // Log the login data for debugging
+    // Simulate login by setting auth token and user type
+    localStorage.setItem('auth', JSON.stringify('dummy-token'));
+    localStorage.setItem('userType', 'student');
+    // Navigate to the student dashboard
+    navigate('/student-dashboard');
   };
 
   // Render the login form

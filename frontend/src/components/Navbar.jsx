@@ -87,8 +87,8 @@ const Navbar = () => {
             <a href="/courses">{t('services')}</a>
             <ul className="dropdown-menu">
               <li><a href="/courses">{t('online')}</a></li>
-              <li><span className="locked-link">{t('classroom')} <span className="lock-icon">🔒</span></span></li>
-              <li><span className="locked-link">{t('softwareDev')} <span className="lock-icon">🔒</span></span></li>
+              <li><span className="locked-link">{t('classroom')} <span className="lock-icon"></span></span></li>
+              <li><span className="locked-link">{t('softwareDev')} <span className="lock-icon"></span></span></li>
             </ul>
             </li> */}
           

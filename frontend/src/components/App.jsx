@@ -32,10 +32,28 @@ import GeneralStudies from './GeneralStudies'
 import Faq from './Faq'
 import Counselling from './Counselling'
 
-import Placements from './Placements'   // ✅ ADDED
+import Placements from './Placements'  
+
+// STUDENTS DASHBOARD 
+import Schedule from '../dashboard/Schedule'
+import StudentDashboard from '../dashboard/StudentDashboard'
+import StudentCourses from '../dashboard/StudentCourses'
+import StudentTest from '../dashboard/StudentTest'
+import StudentAssignments from '../dashboard/StudentAssignments'
+import StudentStudyMaterials from '../dashboard/StudentStudyMaterials'
+import StudentLiveRecordedClasses from '../dashboard/StudentLiveRecordedClasses'
+
+// TEACHER DASHBOARD
+import TeacherDashboard from '../dashboard/TeacherDashboard'
+import TeacherAssignments from '../dashboard/TeacherAssignments'
+import TeacherTest from '../dashboard/TeacherTest'
+import TeacherStudyMaterials from '../dashboard/TeacherStudyMaterials'
+import TeacherSchedule from '../dashboard/TeacherSchedule'
+import TeacherLiveRecordedClasses from '../dashboard/TeacherLiveRecordedClasses'
 
 import ThreadListPage from '../forum/ThreadListPage'
 import ThreadDetailPage from '../forum/ThreadDetailPage'
+
 
 function App() {
   return (
@@ -173,6 +191,100 @@ function App() {
             </div>
           }
         />
+
+         {/* ===== Student Dashboard ===== */}
+        <Route
+         path="/student-dashboard" 
+          element={
+           <StudentDashboard />
+          } 
+        />
+
+        <Route
+         path="/student-courses" 
+          element={
+           <StudentCourses />
+          } 
+        />
+
+        <Route
+         path="/student-test" 
+          element={
+           <StudentTest />
+          } 
+        />
+        
+        <Route
+         path="/student-assignments" 
+          element={
+           <StudentAssignments />
+          } 
+        />
+
+        <Route
+         path="/schedule" 
+          element={
+           <Schedule />
+          } 
+        />    
+
+        <Route
+         path="/student-study-materials" 
+          element={
+           <StudentStudyMaterials />
+          } 
+        />            
+
+        <Route
+         path="/student-live-recorded" 
+          element={
+           <StudentLiveRecordedClasses />
+          } 
+        />          
+
+        {/* ===== Teacher Dashboard ===== */}
+        <Route
+         path="/teacher-dashboard" 
+          element={
+           <TeacherDashboard />
+          } 
+        />
+
+        <Route
+         path="/teacher-assignments" 
+          element={
+           <TeacherAssignments />
+          } 
+        />
+
+        <Route
+         path="/teacher-test" 
+          element={
+           <TeacherTest />
+          } 
+        />        
+
+        <Route
+         path="/teacher-study-materials" 
+          element={
+           <TeacherStudyMaterials />
+          } 
+        />         
+
+        <Route
+         path="/teacher-schedule" 
+          element={
+           <TeacherSchedule />
+          } 
+        />        
+
+        <Route
+         path="/teacher-live-recorded" 
+          element={
+           <TeacherLiveRecordedClasses />
+          } 
+        />     
+
 
         {/* ===== CONTENT ===== */}
         <Route
